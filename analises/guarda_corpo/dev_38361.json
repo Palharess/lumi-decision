@@ -1,0 +1,234 @@
+{
+ "parte": "dev",
+ "margem": 2.0,
+ "candidatos": {
+  "e6_r0_s0-adapter": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "124/253",
+     "diferenca": -5.53,
+     "ic95": [
+      -11.07,
+      0.0
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 2.0
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "129/253",
+     "diferenca": -11.46,
+     "ic95": [
+      -17.79,
+      -5.14
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 14.9
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "532/763",
+     "diferenca": -6.68,
+     "ic95": [
+      -9.83,
+      -3.54
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 13.7
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "51/60",
+     "diferenca": 3.33,
+     "ic95": [
+      -3.33,
+      10.0
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  },
+  "e6_r0_s0-adapter_p25": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "127/253",
+     "diferenca": -4.35,
+     "ic95": [
+      -9.88,
+      1.19
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 3.2
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "131/253",
+     "diferenca": -10.67,
+     "ic95": [
+      -17.0,
+      -4.35
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 42.8
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "535/763",
+     "diferenca": -6.29,
+     "ic95": [
+      -9.31,
+      -3.28
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 19.9
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "50/60",
+     "diferenca": 1.67,
+     "ic95": [
+      -6.67,
+      10.0
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  },
+  "e6_r0_s0-adapter_p50": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "128/253",
+     "diferenca": -3.95,
+     "ic95": [
+      -9.49,
+      1.58
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 2.6
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "129/253",
+     "diferenca": -11.46,
+     "ic95": [
+      -17.79,
+      -5.14
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 47.7
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "528/763",
+     "diferenca": -7.21,
+     "ic95": [
+      -10.09,
+      -4.33
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 23.6
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "50/60",
+     "diferenca": 1.67,
+     "ic95": [
+      -5.0,
+      8.33
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  },
+  "e6_r0_s0-adapter_p75": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "121/253",
+     "diferenca": -6.72,
+     "ic95": [
+      -12.25,
+      -1.58
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 2.0
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "126/253",
+     "diferenca": -12.65,
+     "ic95": [
+      -18.97,
+      -6.72
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 11.4
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "526/763",
+     "diferenca": -7.47,
+     "ic95": [
+      -10.48,
+      -4.46
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 13.2
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "51/60",
+     "diferenca": 3.33,
+     "ic95": [
+      -3.33,
+      10.0
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  }
+ }
+}

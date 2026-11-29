@@ -150,6 +150,11 @@ Os números estão em `analises/bench_diag.md`.
     - os 4 formatos sorteados de forma equilibrada.
   - R0 s0 e s1 (38354/38355): dados e número de atualizações iguais aos do E3b;
   - R0 s0 na decisão: 72,03 contra 72,21 do E3b, −0,18 [−0,60; +0,24]. Reproduz. O s1 espera o job 38362.
+- **Situação em 29/11, 19h:**
+  - R0 s1 na decisão (38362): 73,12 contra 72,59 do E3b, +0,53 [+0,11; +0,96]. Reproduz, e a conferência de
+    reprodução passa nas 2 sementes. R1 e R2 (38356–38359) têm os mesmos dados e atualizações do E3b.
+  - Preservação do R0 (38361/38363): reprova nos 4 pontos das 2 sementes, já com 25% do treino (A `cot` −10,7 nas
+    duas). Esperar um ponto inicial do treino pela letra não resolve o vazamento.
 
 ## Comandos (por semente `s`; na s1 acrescentar `--seed 1 --data-seed 0`)
 
