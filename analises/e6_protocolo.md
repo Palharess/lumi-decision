@@ -127,6 +127,30 @@ Os números estão em `analises/bench_diag.md`.
   - O R1 e o R2 só começam se ele terminar bem (`afterok`); o R0 não depende dele.
   - O teste curto não entra em nenhuma comparação.
 
+## Emenda 2 (29/11/2026, antes de qualquer resultado do R1 e do R2): script de análise
+
+- **`scripts/analise_e6.py`** aplica a conferência de reprodução e os critérios 1 a 4. Os testes estão em
+  `tests/test_analise_e6.py`.
+  - Ele lê uma cópia do `runs/` do cluster (as pastas `profdev_*` e os `treino_meta.json`) e os vereditos de
+    `analises/guarda_corpo/`.
+  - Uso: `python scripts/analise_e6.py <cópia do runs/> --saida analises/e6_resultados.json`.
+- **Onde o protocolo não dizia:**
+  - o IC da decisão é o da M3 (2.000 réplicas, semente 0), arredondado a 2 casas antes de comparar com −1,5;
+  - a reprodução compara as médias pontuais (|R0 − E3b| ≤ 1 ponto) e confere também a exposição casada: R0, R1 e
+    R2 com o mesmo número de atualizações do E3b na mesma semente;
+  - a "média de decisão nas 2 sementes" é a média simples das duas médias das 4 com professor;
+  - empate exato nessa média não escolhe ninguém;
+  - um braço pode passar na preservação sem ser não inferior. Se isso acontecer e nenhum braço passar nas duas
+    coisas, nenhuma receita é adotada e o R3 não entra, porque o protocolo só prevê o R3 quando nenhum passa na
+    preservação. A decisão volta para o Gabriel antes de seguir.
+- **Situação em 29/11:**
+  - o teste curto (38353) terminou bem, e o R1 e o R2 foram liberados:
+    - 45,8 GB de memória;
+    - âncoras pequenas e diferentes de zero;
+    - os 4 formatos sorteados de forma equilibrada.
+  - R0 s0 e s1 (38354/38355): dados e número de atualizações iguais aos do E3b;
+  - R0 s0 na decisão: 72,03 contra 72,21 do E3b, −0,18 [−0,60; +0,24]. Reproduz. O s1 espera o job 38362.
+
 ## Comandos (por semente `s`; na s1 acrescentar `--seed 1 --data-seed 0`)
 
 ```
