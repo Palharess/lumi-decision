@@ -1,0 +1,234 @@
+{
+ "parte": "dev",
+ "margem": 2.0,
+ "candidatos": {
+  "e6_r1_s0-adapter": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "121/253",
+     "diferenca": -6.72,
+     "ic95": [
+      -12.25,
+      -1.19
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 2.5
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "126/253",
+     "diferenca": -12.65,
+     "ic95": [
+      -18.58,
+      -6.72
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 83.0
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "538/763",
+     "diferenca": -5.9,
+     "ic95": [
+      -8.91,
+      -2.88
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 30.3
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "53/60",
+     "diferenca": 6.67,
+     "ic95": [
+      0.0,
+      15.0
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  },
+  "e6_r1_s0-adapter_p25": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "131/253",
+     "diferenca": -2.77,
+     "ic95": [
+      -8.3,
+      2.37
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 4.3
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "137/253",
+     "diferenca": -8.3,
+     "ic95": [
+      -14.23,
+      -2.37
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 316.9
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "557/763",
+     "diferenca": -3.41,
+     "ic95": [
+      -6.03,
+      -0.79
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 98.1
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "53/60",
+     "diferenca": 6.67,
+     "ic95": [
+      1.67,
+      13.33
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  },
+  "e6_r1_s0-adapter_p50": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "132/253",
+     "diferenca": -2.37,
+     "ic95": [
+      -7.91,
+      3.16
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 2.8
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "138/253",
+     "diferenca": -7.91,
+     "ic95": [
+      -13.83,
+      -1.98
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 163.4
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "538/763",
+     "diferenca": -5.9,
+     "ic95": [
+      -8.91,
+      -2.88
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 37.2
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "51/60",
+     "diferenca": 3.33,
+     "ic95": [
+      -5.0,
+      11.67
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  },
+  "e6_r1_s0-adapter_p75": {
+   "medidas": {
+    "A_direct": {
+     "base": "138/253",
+     "candidato": "121/253",
+     "diferenca": -6.72,
+     "ic95": [
+      -11.86,
+      -1.58
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 5.0,
+      "candidato": 2.7
+     }
+    },
+    "A_cot": {
+     "base": "158/253",
+     "candidato": "134/253",
+     "diferenca": -9.49,
+     "ic95": [
+      -15.42,
+      -3.95
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 271.8,
+      "candidato": 96.2
+     }
+    },
+    "ENEM_cot": {
+     "base": "583/763",
+     "candidato": "546/763",
+     "diferenca": -4.85,
+     "ic95": [
+      -7.86,
+      -1.83
+     ],
+     "passa": false,
+     "tokens_medio": {
+      "base": 156.6,
+      "candidato": 33.4
+     }
+    },
+    "B": {
+     "base": "49/60",
+     "candidato": "53/60",
+     "diferenca": 6.67,
+     "ic95": [
+      0.0,
+      15.0
+     ],
+     "passa": true
+    }
+   },
+   "passa": false
+  }
+ }
+}

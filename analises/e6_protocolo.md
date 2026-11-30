@@ -155,6 +155,13 @@ Os números estão em `analises/bench_diag.md`.
     reprodução passa nas 2 sementes. R1 e R2 (38356–38359) têm os mesmos dados e atualizações do E3b.
   - Preservação do R0 (38361/38363): reprova nos 4 pontos das 2 sementes, já com 25% do treino (A `cot` −10,7 nas
     duas). Esperar um ponto inicial do treino pela letra não resolve o vazamento.
+- **Situação em 29/11, 23h30 (R1; o R2 ainda não foi avaliado):**
+  - Decisão no adaptador final: R1 − R0 dá +0,43 [−0,28; +1,13] na s0 e −0,22 [−1,00; +0,58] na s1, não inferior
+    nas duas sementes (72,46 e 72,90).
+  - Preservação do R1 s0 (38365): reprova nos 4 pontos. O vazamento diminui, mas não some: em A `cot` o Lumi gera
+    em média 272 tokens, o R0 gera 15 e o R1, 83 (317 com 25% do treino). Mesmo raciocinando por extenso aos 25%, o
+    R1 fica em 137/253 contra 158/253 do Lumi (−8,3 [−14,2; −2,4]), então há perda além do formato.
+  - A preservação do R1 s1 (38367) está rodando.
 
 ## Comandos (por semente `s`; na s1 acrescentar `--seed 1 --data-seed 0`)
 
