@@ -161,7 +161,11 @@ Os números estão em `analises/bench_diag.md`.
   - Preservação do R1 s0 (38365): reprova nos 4 pontos. O vazamento diminui, mas não some: em A `cot` o Lumi gera
     em média 272 tokens, o R0 gera 15 e o R1, 83 (317 com 25% do treino). Mesmo raciocinando por extenso aos 25%, o
     R1 fica em 137/253 contra 158/253 do Lumi (−8,3 [−14,2; −2,4]), então há perda além do formato.
-  - A preservação do R1 s1 (38367) está rodando.
+  - Preservação do R1 s1 (38367): também reprova nos 4 pontos.
+    - O ponto de 25% passa no ENEM `cot` (570/763, −1,7 [−4,5; +1,1]) e na B.
+    - Ele reprova em A `direct` (119/253, −7,5 [−12,7; −2,4]) e em A `cot` (134/253, −9,5 [−15,4; −3,6]).
+    - Em A `cot`, o R1 s1 gera em média 285 tokens aos 25% e 69 no final.
+    - Pelo critério 3, o R1 não pode ser adotado. Só resta o R2, cujas avaliações (38368–38371) esperam GPU.
 
 ## Comandos (por semente `s`; na s1 acrescentar `--seed 1 --data-seed 0`)
 
